@@ -1,0 +1,7 @@
+*.blend binary
+*.glb binary
+*.tif binary
+*.npy binary
+*.npz binary
+*.pkl binary
+*.geojson -diff

@@ -1,0 +1,3029 @@
+{
+ "not_": "Köken taban ortasında, ön cephe -Y (glTF: +Z). Her GLB içinde _L0/_L1/_L2 düğümleri.",
+ "tipler": [
+  {
+   "tip": "Ev_1K_A",
+   "dosya": "01_Konut/Ev_1K_A.glb",
+   "kategori": "01_Konut",
+   "en_m": 11,
+   "boy_m": 8.5,
+   "yukseklik_m": 5.9,
+   "kat": 1,
+   "ucgen_lod": [
+    140,
+    62,
+    32
+   ]
+  },
+  {
+   "tip": "Ev_2K_A",
+   "dosya": "01_Konut/Ev_2K_A.glb",
+   "kategori": "01_Konut",
+   "en_m": 11,
+   "boy_m": 9,
+   "yukseklik_m": 8.9,
+   "kat": 2,
+   "ucgen_lod": [
+    184,
+    90,
+    40
+   ]
+  },
+  {
+   "tip": "Ev_1K_B",
+   "dosya": "01_Konut/Ev_1K_B.glb",
+   "kategori": "01_Konut",
+   "en_m": 11,
+   "boy_m": 8.5,
+   "yukseklik_m": 5.9,
+   "kat": 1,
+   "ucgen_lod": [
+    140,
+    62,
+    32
+   ]
+  },
+  {
+   "tip": "Ev_2K_B",
+   "dosya": "01_Konut/Ev_2K_B.glb",
+   "kategori": "01_Konut",
+   "en_m": 11,
+   "boy_m": 9,
+   "yukseklik_m": 8.9,
+   "kat": 2,
+   "ucgen_lod": [
+    184,
+    90,
+    40
+   ]
+  },
+  {
+   "tip": "Ev_1K_C",
+   "dosya": "01_Konut/Ev_1K_C.glb",
+   "kategori": "01_Konut",
+   "en_m": 11,
+   "boy_m": 8.5,
+   "yukseklik_m": 5.7,
+   "kat": 1,
+   "ucgen_lod": [
+    104,
+    52,
+    32
+   ]
+  },
+  {
+   "tip": "Ev_2K_C",
+   "dosya": "01_Konut/Ev_2K_C.glb",
+   "kategori": "01_Konut",
+   "en_m": 11,
+   "boy_m": 9,
+   "yukseklik_m": 8.7,
+   "kat": 2,
+   "ucgen_lod": [
+    148,
+    80,
+    40
+   ]
+  },
+  {
+   "tip": "Ev_1K_D",
+   "dosya": "01_Konut/Ev_1K_D.glb",
+   "kategori": "01_Konut",
+   "en_m": 11,
+   "boy_m": 8.5,
+   "yukseklik_m": 5.5,
+   "kat": 1,
+   "ucgen_lod": [
+    140,
+    82,
+    28
+   ]
+  },
+  {
+   "tip": "Ev_2K_D",
+   "dosya": "01_Konut/Ev_2K_D.glb",
+   "kategori": "01_Konut",
+   "en_m": 11,
+   "boy_m": 9,
+   "yukseklik_m": 8.5,
+   "kat": 2,
+   "ucgen_lod": [
+    184,
+    110,
+    36
+   ]
+  },
+  {
+   "tip": "Kulube_A",
+   "dosya": "01_Konut/Kulube_A.glb",
+   "kategori": "01_Konut",
+   "en_m": 6,
+   "boy_m": 4.5,
+   "yukseklik_m": 3.4,
+   "kat": 1,
+   "ucgen_lod": [
+    20,
+    16,
+    14
+   ]
+  },
+  {
+   "tip": "Villa_A",
+   "dosya": "01_Konut/Villa_A.glb",
+   "kategori": "01_Konut",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 9.2,
+   "kat": 2,
+   "ucgen_lod": [
+    182,
+    88,
+    42
+   ]
+  },
+  {
+   "tip": "Kulube_B",
+   "dosya": "01_Konut/Kulube_B.glb",
+   "kategori": "01_Konut",
+   "en_m": 6,
+   "boy_m": 4.5,
+   "yukseklik_m": 3.0,
+   "kat": 1,
+   "ucgen_lod": [
+    20,
+    20,
+    18
+   ]
+  },
+  {
+   "tip": "Villa_B",
+   "dosya": "01_Konut/Villa_B.glb",
+   "kategori": "01_Konut",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 9.2,
+   "kat": 2,
+   "ucgen_lod": [
+    182,
+    88,
+    42
+   ]
+  },
+  {
+   "tip": "Apartman_S_3K_A",
+   "dosya": "01_Konut/Apartman_S_3K_A.glb",
+   "kategori": "01_Konut",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 12.2,
+   "kat": 3,
+   "ucgen_lod": [
+    404,
+    210,
+    48
+   ]
+  },
+  {
+   "tip": "Apartman_S_3K_B",
+   "dosya": "01_Konut/Apartman_S_3K_B.glb",
+   "kategori": "01_Konut",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 12.2,
+   "kat": 3,
+   "ucgen_lod": [
+    404,
+    210,
+    48
+   ]
+  },
+  {
+   "tip": "Apartman_S_3K_C",
+   "dosya": "01_Konut/Apartman_S_3K_C.glb",
+   "kategori": "01_Konut",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 11.9,
+   "kat": 3,
+   "ucgen_lod": [
+    454,
+    250,
+    44
+   ]
+  },
+  {
+   "tip": "Apartman_S_3K_D",
+   "dosya": "01_Konut/Apartman_S_3K_D.glb",
+   "kategori": "01_Konut",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 11.9,
+   "kat": 3,
+   "ucgen_lod": [
+    454,
+    250,
+    44
+   ]
+  },
+  {
+   "tip": "Apartman_S_4K_A",
+   "dosya": "01_Konut/Apartman_S_4K_A.glb",
+   "kategori": "01_Konut",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 15.2,
+   "kat": 4,
+   "ucgen_lod": [
+    524,
+    270,
+    56
+   ]
+  },
+  {
+   "tip": "Apartman_S_4K_B",
+   "dosya": "01_Konut/Apartman_S_4K_B.glb",
+   "kategori": "01_Konut",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 15.2,
+   "kat": 4,
+   "ucgen_lod": [
+    524,
+    270,
+    56
+   ]
+  },
+  {
+   "tip": "Apartman_S_4K_C",
+   "dosya": "01_Konut/Apartman_S_4K_C.glb",
+   "kategori": "01_Konut",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 14.9,
+   "kat": 4,
+   "ucgen_lod": [
+    574,
+    310,
+    52
+   ]
+  },
+  {
+   "tip": "Apartman_S_4K_D",
+   "dosya": "01_Konut/Apartman_S_4K_D.glb",
+   "kategori": "01_Konut",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 14.9,
+   "kat": 4,
+   "ucgen_lod": [
+    574,
+    310,
+    52
+   ]
+  },
+  {
+   "tip": "Apartman_S_5K_A",
+   "dosya": "01_Konut/Apartman_S_5K_A.glb",
+   "kategori": "01_Konut",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 18.2,
+   "kat": 5,
+   "ucgen_lod": [
+    644,
+    330,
+    64
+   ]
+  },
+  {
+   "tip": "Apartman_S_5K_B",
+   "dosya": "01_Konut/Apartman_S_5K_B.glb",
+   "kategori": "01_Konut",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 18.2,
+   "kat": 5,
+   "ucgen_lod": [
+    644,
+    330,
+    64
+   ]
+  },
+  {
+   "tip": "Apartman_S_5K_C",
+   "dosya": "01_Konut/Apartman_S_5K_C.glb",
+   "kategori": "01_Konut",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 17.9,
+   "kat": 5,
+   "ucgen_lod": [
+    694,
+    370,
+    60
+   ]
+  },
+  {
+   "tip": "Apartman_S_5K_D",
+   "dosya": "01_Konut/Apartman_S_5K_D.glb",
+   "kategori": "01_Konut",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 17.9,
+   "kat": 5,
+   "ucgen_lod": [
+    694,
+    370,
+    60
+   ]
+  },
+  {
+   "tip": "Apartman_S_6K_A",
+   "dosya": "01_Konut/Apartman_S_6K_A.glb",
+   "kategori": "01_Konut",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 21.2,
+   "kat": 6,
+   "ucgen_lod": [
+    764,
+    390,
+    72
+   ]
+  },
+  {
+   "tip": "Apartman_S_6K_B",
+   "dosya": "01_Konut/Apartman_S_6K_B.glb",
+   "kategori": "01_Konut",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 21.2,
+   "kat": 6,
+   "ucgen_lod": [
+    764,
+    390,
+    72
+   ]
+  },
+  {
+   "tip": "Apartman_S_6K_C",
+   "dosya": "01_Konut/Apartman_S_6K_C.glb",
+   "kategori": "01_Konut",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 20.9,
+   "kat": 6,
+   "ucgen_lod": [
+    814,
+    430,
+    68
+   ]
+  },
+  {
+   "tip": "Apartman_S_6K_D",
+   "dosya": "01_Konut/Apartman_S_6K_D.glb",
+   "kategori": "01_Konut",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 20.9,
+   "kat": 6,
+   "ucgen_lod": [
+    814,
+    430,
+    68
+   ]
+  },
+  {
+   "tip": "Apartman_S_7K_A",
+   "dosya": "01_Konut/Apartman_S_7K_A.glb",
+   "kategori": "01_Konut",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 24.2,
+   "kat": 7,
+   "ucgen_lod": [
+    884,
+    450,
+    80
+   ]
+  },
+  {
+   "tip": "Apartman_S_7K_B",
+   "dosya": "01_Konut/Apartman_S_7K_B.glb",
+   "kategori": "01_Konut",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 24.2,
+   "kat": 7,
+   "ucgen_lod": [
+    884,
+    450,
+    80
+   ]
+  },
+  {
+   "tip": "Apartman_S_7K_C",
+   "dosya": "01_Konut/Apartman_S_7K_C.glb",
+   "kategori": "01_Konut",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 23.9,
+   "kat": 7,
+   "ucgen_lod": [
+    934,
+    490,
+    76
+   ]
+  },
+  {
+   "tip": "Apartman_S_7K_D",
+   "dosya": "01_Konut/Apartman_S_7K_D.glb",
+   "kategori": "01_Konut",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 23.9,
+   "kat": 7,
+   "ucgen_lod": [
+    934,
+    490,
+    76
+   ]
+  },
+  {
+   "tip": "Apartman_M_3K_A",
+   "dosya": "01_Konut/Apartman_M_3K_A.glb",
+   "kategori": "01_Konut",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 12.4,
+   "kat": 3,
+   "ucgen_lod": [
+    602,
+    286,
+    48
+   ]
+  },
+  {
+   "tip": "Apartman_M_3K_B",
+   "dosya": "01_Konut/Apartman_M_3K_B.glb",
+   "kategori": "01_Konut",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 12.4,
+   "kat": 3,
+   "ucgen_lod": [
+    602,
+    286,
+    48
+   ]
+  },
+  {
+   "tip": "Apartman_M_3K_C",
+   "dosya": "01_Konut/Apartman_M_3K_C.glb",
+   "kategori": "01_Konut",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 11.9,
+   "kat": 3,
+   "ucgen_lod": [
+    662,
+    326,
+    44
+   ]
+  },
+  {
+   "tip": "Apartman_M_3K_D",
+   "dosya": "01_Konut/Apartman_M_3K_D.glb",
+   "kategori": "01_Konut",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 11.9,
+   "kat": 3,
+   "ucgen_lod": [
+    662,
+    326,
+    44
+   ]
+  },
+  {
+   "tip": "Apartman_M_4K_A",
+   "dosya": "01_Konut/Apartman_M_4K_A.glb",
+   "kategori": "01_Konut",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 15.4,
+   "kat": 4,
+   "ucgen_lod": [
+    786,
+    378,
+    56
+   ]
+  },
+  {
+   "tip": "Apartman_M_4K_B",
+   "dosya": "01_Konut/Apartman_M_4K_B.glb",
+   "kategori": "01_Konut",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 15.4,
+   "kat": 4,
+   "ucgen_lod": [
+    786,
+    378,
+    56
+   ]
+  },
+  {
+   "tip": "Apartman_M_4K_C",
+   "dosya": "01_Konut/Apartman_M_4K_C.glb",
+   "kategori": "01_Konut",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 14.9,
+   "kat": 4,
+   "ucgen_lod": [
+    846,
+    418,
+    52
+   ]
+  },
+  {
+   "tip": "Apartman_M_4K_D",
+   "dosya": "01_Konut/Apartman_M_4K_D.glb",
+   "kategori": "01_Konut",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 14.9,
+   "kat": 4,
+   "ucgen_lod": [
+    846,
+    418,
+    52
+   ]
+  },
+  {
+   "tip": "Apartman_M_5K_A",
+   "dosya": "01_Konut/Apartman_M_5K_A.glb",
+   "kategori": "01_Konut",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 18.4,
+   "kat": 5,
+   "ucgen_lod": [
+    970,
+    470,
+    64
+   ]
+  },
+  {
+   "tip": "Apartman_M_5K_B",
+   "dosya": "01_Konut/Apartman_M_5K_B.glb",
+   "kategori": "01_Konut",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 18.4,
+   "kat": 5,
+   "ucgen_lod": [
+    970,
+    470,
+    64
+   ]
+  },
+  {
+   "tip": "Apartman_M_5K_C",
+   "dosya": "01_Konut/Apartman_M_5K_C.glb",
+   "kategori": "01_Konut",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 17.9,
+   "kat": 5,
+   "ucgen_lod": [
+    1030,
+    510,
+    60
+   ]
+  },
+  {
+   "tip": "Apartman_M_5K_D",
+   "dosya": "01_Konut/Apartman_M_5K_D.glb",
+   "kategori": "01_Konut",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 17.9,
+   "kat": 5,
+   "ucgen_lod": [
+    1030,
+    510,
+    60
+   ]
+  },
+  {
+   "tip": "Apartman_M_6K_A",
+   "dosya": "01_Konut/Apartman_M_6K_A.glb",
+   "kategori": "01_Konut",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 21.4,
+   "kat": 6,
+   "ucgen_lod": [
+    1154,
+    562,
+    72
+   ]
+  },
+  {
+   "tip": "Apartman_M_6K_B",
+   "dosya": "01_Konut/Apartman_M_6K_B.glb",
+   "kategori": "01_Konut",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 21.4,
+   "kat": 6,
+   "ucgen_lod": [
+    1154,
+    562,
+    72
+   ]
+  },
+  {
+   "tip": "Apartman_M_6K_C",
+   "dosya": "01_Konut/Apartman_M_6K_C.glb",
+   "kategori": "01_Konut",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 20.9,
+   "kat": 6,
+   "ucgen_lod": [
+    1214,
+    602,
+    68
+   ]
+  },
+  {
+   "tip": "Apartman_M_6K_D",
+   "dosya": "01_Konut/Apartman_M_6K_D.glb",
+   "kategori": "01_Konut",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 20.9,
+   "kat": 6,
+   "ucgen_lod": [
+    1214,
+    602,
+    68
+   ]
+  },
+  {
+   "tip": "Apartman_M_7K_A",
+   "dosya": "01_Konut/Apartman_M_7K_A.glb",
+   "kategori": "01_Konut",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 24.4,
+   "kat": 7,
+   "ucgen_lod": [
+    1338,
+    654,
+    80
+   ]
+  },
+  {
+   "tip": "Apartman_M_7K_B",
+   "dosya": "01_Konut/Apartman_M_7K_B.glb",
+   "kategori": "01_Konut",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 24.4,
+   "kat": 7,
+   "ucgen_lod": [
+    1338,
+    654,
+    80
+   ]
+  },
+  {
+   "tip": "Apartman_M_7K_C",
+   "dosya": "01_Konut/Apartman_M_7K_C.glb",
+   "kategori": "01_Konut",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 23.9,
+   "kat": 7,
+   "ucgen_lod": [
+    1398,
+    694,
+    76
+   ]
+  },
+  {
+   "tip": "Apartman_M_7K_D",
+   "dosya": "01_Konut/Apartman_M_7K_D.glb",
+   "kategori": "01_Konut",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 23.9,
+   "kat": 7,
+   "ucgen_lod": [
+    1398,
+    694,
+    76
+   ]
+  },
+  {
+   "tip": "Apartman_L_3K_A",
+   "dosya": "01_Konut/Apartman_L_3K_A.glb",
+   "kategori": "01_Konut",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 12.6,
+   "kat": 3,
+   "ucgen_lod": [
+    776,
+    350,
+    48
+   ]
+  },
+  {
+   "tip": "Apartman_L_3K_B",
+   "dosya": "01_Konut/Apartman_L_3K_B.glb",
+   "kategori": "01_Konut",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 12.6,
+   "kat": 3,
+   "ucgen_lod": [
+    776,
+    350,
+    48
+   ]
+  },
+  {
+   "tip": "Apartman_L_3K_C",
+   "dosya": "01_Konut/Apartman_L_3K_C.glb",
+   "kategori": "01_Konut",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 11.9,
+   "kat": 3,
+   "ucgen_lod": [
+    816,
+    390,
+    44
+   ]
+  },
+  {
+   "tip": "Apartman_L_3K_D",
+   "dosya": "01_Konut/Apartman_L_3K_D.glb",
+   "kategori": "01_Konut",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 11.9,
+   "kat": 3,
+   "ucgen_lod": [
+    816,
+    390,
+    44
+   ]
+  },
+  {
+   "tip": "Apartman_L_4K_A",
+   "dosya": "01_Konut/Apartman_L_4K_A.glb",
+   "kategori": "01_Konut",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 15.6,
+   "kat": 4,
+   "ucgen_lod": [
+    1008,
+    466,
+    56
+   ]
+  },
+  {
+   "tip": "Apartman_L_4K_B",
+   "dosya": "01_Konut/Apartman_L_4K_B.glb",
+   "kategori": "01_Konut",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 15.6,
+   "kat": 4,
+   "ucgen_lod": [
+    1008,
+    466,
+    56
+   ]
+  },
+  {
+   "tip": "Apartman_L_4K_C",
+   "dosya": "01_Konut/Apartman_L_4K_C.glb",
+   "kategori": "01_Konut",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 14.9,
+   "kat": 4,
+   "ucgen_lod": [
+    1048,
+    506,
+    52
+   ]
+  },
+  {
+   "tip": "Apartman_L_4K_D",
+   "dosya": "01_Konut/Apartman_L_4K_D.glb",
+   "kategori": "01_Konut",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 14.9,
+   "kat": 4,
+   "ucgen_lod": [
+    1048,
+    506,
+    52
+   ]
+  },
+  {
+   "tip": "Apartman_L_5K_A",
+   "dosya": "01_Konut/Apartman_L_5K_A.glb",
+   "kategori": "01_Konut",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 18.6,
+   "kat": 5,
+   "ucgen_lod": [
+    1240,
+    582,
+    64
+   ]
+  },
+  {
+   "tip": "Apartman_L_5K_B",
+   "dosya": "01_Konut/Apartman_L_5K_B.glb",
+   "kategori": "01_Konut",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 18.6,
+   "kat": 5,
+   "ucgen_lod": [
+    1240,
+    582,
+    64
+   ]
+  },
+  {
+   "tip": "Apartman_L_5K_C",
+   "dosya": "01_Konut/Apartman_L_5K_C.glb",
+   "kategori": "01_Konut",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 17.9,
+   "kat": 5,
+   "ucgen_lod": [
+    1280,
+    622,
+    60
+   ]
+  },
+  {
+   "tip": "Apartman_L_5K_D",
+   "dosya": "01_Konut/Apartman_L_5K_D.glb",
+   "kategori": "01_Konut",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 17.9,
+   "kat": 5,
+   "ucgen_lod": [
+    1280,
+    622,
+    60
+   ]
+  },
+  {
+   "tip": "Apartman_L_6K_A",
+   "dosya": "01_Konut/Apartman_L_6K_A.glb",
+   "kategori": "01_Konut",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 21.6,
+   "kat": 6,
+   "ucgen_lod": [
+    1472,
+    698,
+    72
+   ]
+  },
+  {
+   "tip": "Apartman_L_6K_B",
+   "dosya": "01_Konut/Apartman_L_6K_B.glb",
+   "kategori": "01_Konut",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 21.6,
+   "kat": 6,
+   "ucgen_lod": [
+    1472,
+    698,
+    72
+   ]
+  },
+  {
+   "tip": "Apartman_L_6K_C",
+   "dosya": "01_Konut/Apartman_L_6K_C.glb",
+   "kategori": "01_Konut",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 20.9,
+   "kat": 6,
+   "ucgen_lod": [
+    1512,
+    738,
+    68
+   ]
+  },
+  {
+   "tip": "Apartman_L_6K_D",
+   "dosya": "01_Konut/Apartman_L_6K_D.glb",
+   "kategori": "01_Konut",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 20.9,
+   "kat": 6,
+   "ucgen_lod": [
+    1512,
+    738,
+    68
+   ]
+  },
+  {
+   "tip": "Apartman_L_7K_A",
+   "dosya": "01_Konut/Apartman_L_7K_A.glb",
+   "kategori": "01_Konut",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 24.6,
+   "kat": 7,
+   "ucgen_lod": [
+    1704,
+    814,
+    80
+   ]
+  },
+  {
+   "tip": "Apartman_L_7K_B",
+   "dosya": "01_Konut/Apartman_L_7K_B.glb",
+   "kategori": "01_Konut",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 24.6,
+   "kat": 7,
+   "ucgen_lod": [
+    1704,
+    814,
+    80
+   ]
+  },
+  {
+   "tip": "Apartman_L_7K_C",
+   "dosya": "01_Konut/Apartman_L_7K_C.glb",
+   "kategori": "01_Konut",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 23.9,
+   "kat": 7,
+   "ucgen_lod": [
+    1744,
+    854,
+    76
+   ]
+  },
+  {
+   "tip": "Apartman_L_7K_D",
+   "dosya": "01_Konut/Apartman_L_7K_D.glb",
+   "kategori": "01_Konut",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 23.9,
+   "kat": 7,
+   "ucgen_lod": [
+    1744,
+    854,
+    76
+   ]
+  },
+  {
+   "tip": "Blok_S_8K_A",
+   "dosya": "01_Konut/Blok_S_8K_A.glb",
+   "kategori": "01_Konut",
+   "en_m": 22,
+   "boy_m": 20,
+   "yukseklik_m": 27.5,
+   "kat": 8,
+   "ucgen_lod": [
+    1466,
+    754,
+    140
+   ]
+  },
+  {
+   "tip": "Blok_S_8K_B",
+   "dosya": "01_Konut/Blok_S_8K_B.glb",
+   "kategori": "01_Konut",
+   "en_m": 22,
+   "boy_m": 20,
+   "yukseklik_m": 27.5,
+   "kat": 8,
+   "ucgen_lod": [
+    1466,
+    754,
+    140
+   ]
+  },
+  {
+   "tip": "Blok_S_10K_A",
+   "dosya": "01_Konut/Blok_S_10K_A.glb",
+   "kategori": "01_Konut",
+   "en_m": 22,
+   "boy_m": 20,
+   "yukseklik_m": 33.5,
+   "kat": 10,
+   "ucgen_lod": [
+    1794,
+    922,
+    164
+   ]
+  },
+  {
+   "tip": "Blok_S_10K_B",
+   "dosya": "01_Konut/Blok_S_10K_B.glb",
+   "kategori": "01_Konut",
+   "en_m": 22,
+   "boy_m": 20,
+   "yukseklik_m": 33.5,
+   "kat": 10,
+   "ucgen_lod": [
+    1794,
+    922,
+    164
+   ]
+  },
+  {
+   "tip": "Blok_S_12K_A",
+   "dosya": "01_Konut/Blok_S_12K_A.glb",
+   "kategori": "01_Konut",
+   "en_m": 22,
+   "boy_m": 20,
+   "yukseklik_m": 39.5,
+   "kat": 12,
+   "ucgen_lod": [
+    2122,
+    1090,
+    188
+   ]
+  },
+  {
+   "tip": "Blok_S_12K_B",
+   "dosya": "01_Konut/Blok_S_12K_B.glb",
+   "kategori": "01_Konut",
+   "en_m": 22,
+   "boy_m": 20,
+   "yukseklik_m": 39.5,
+   "kat": 12,
+   "ucgen_lod": [
+    2122,
+    1090,
+    188
+   ]
+  },
+  {
+   "tip": "Blok_L_8K_A",
+   "dosya": "01_Konut/Blok_L_8K_A.glb",
+   "kategori": "01_Konut",
+   "en_m": 32,
+   "boy_m": 18,
+   "yukseklik_m": 27.5,
+   "kat": 8,
+   "ucgen_lod": [
+    1462,
+    722,
+    140
+   ]
+  },
+  {
+   "tip": "Blok_L_8K_B",
+   "dosya": "01_Konut/Blok_L_8K_B.glb",
+   "kategori": "01_Konut",
+   "en_m": 32,
+   "boy_m": 18,
+   "yukseklik_m": 27.5,
+   "kat": 8,
+   "ucgen_lod": [
+    1462,
+    722,
+    140
+   ]
+  },
+  {
+   "tip": "Blok_L_10K_A",
+   "dosya": "01_Konut/Blok_L_10K_A.glb",
+   "kategori": "01_Konut",
+   "en_m": 32,
+   "boy_m": 18,
+   "yukseklik_m": 33.5,
+   "kat": 10,
+   "ucgen_lod": [
+    1774,
+    882,
+    164
+   ]
+  },
+  {
+   "tip": "Blok_L_10K_B",
+   "dosya": "01_Konut/Blok_L_10K_B.glb",
+   "kategori": "01_Konut",
+   "en_m": 32,
+   "boy_m": 18,
+   "yukseklik_m": 33.5,
+   "kat": 10,
+   "ucgen_lod": [
+    1774,
+    882,
+    164
+   ]
+  },
+  {
+   "tip": "Blok_L_12K_A",
+   "dosya": "01_Konut/Blok_L_12K_A.glb",
+   "kategori": "01_Konut",
+   "en_m": 32,
+   "boy_m": 18,
+   "yukseklik_m": 39.5,
+   "kat": 12,
+   "ucgen_lod": [
+    2086,
+    1042,
+    188
+   ]
+  },
+  {
+   "tip": "Blok_L_12K_B",
+   "dosya": "01_Konut/Blok_L_12K_B.glb",
+   "kategori": "01_Konut",
+   "en_m": 32,
+   "boy_m": 18,
+   "yukseklik_m": 39.5,
+   "kat": 12,
+   "ucgen_lod": [
+    2086,
+    1042,
+    188
+   ]
+  },
+  {
+   "tip": "TOKI_5K_A",
+   "dosya": "01_Konut/TOKI_5K_A.glb",
+   "kategori": "01_Konut",
+   "en_m": 26,
+   "boy_m": 20,
+   "yukseklik_m": 18.1,
+   "kat": 5,
+   "ucgen_lod": [
+    806,
+    454,
+    104
+   ]
+  },
+  {
+   "tip": "TOKI_5K_B",
+   "dosya": "01_Konut/TOKI_5K_B.glb",
+   "kategori": "01_Konut",
+   "en_m": 26,
+   "boy_m": 20,
+   "yukseklik_m": 18.1,
+   "kat": 5,
+   "ucgen_lod": [
+    806,
+    454,
+    104
+   ]
+  },
+  {
+   "tip": "TOKI_9K_A",
+   "dosya": "01_Konut/TOKI_9K_A.glb",
+   "kategori": "01_Konut",
+   "en_m": 26,
+   "boy_m": 20,
+   "yukseklik_m": 30.1,
+   "kat": 9,
+   "ucgen_lod": [
+    1462,
+    790,
+    152
+   ]
+  },
+  {
+   "tip": "TOKI_9K_B",
+   "dosya": "01_Konut/TOKI_9K_B.glb",
+   "kategori": "01_Konut",
+   "en_m": 26,
+   "boy_m": 20,
+   "yukseklik_m": 30.1,
+   "kat": 9,
+   "ucgen_lod": [
+    1462,
+    790,
+    152
+   ]
+  },
+  {
+   "tip": "DukkanliApt_S_3K_A",
+   "dosya": "02_Ticaret/DukkanliApt_S_3K_A.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 13.1,
+   "kat": 3,
+   "ucgen_lod": [
+    358,
+    186,
+    56
+   ]
+  },
+  {
+   "tip": "DukkanliApt_S_3K_B",
+   "dosya": "02_Ticaret/DukkanliApt_S_3K_B.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 13.1,
+   "kat": 3,
+   "ucgen_lod": [
+    358,
+    186,
+    56
+   ]
+  },
+  {
+   "tip": "DukkanliApt_S_3K_C",
+   "dosya": "02_Ticaret/DukkanliApt_S_3K_C.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 12.8,
+   "kat": 3,
+   "ucgen_lod": [
+    408,
+    226,
+    52
+   ]
+  },
+  {
+   "tip": "DukkanliApt_S_4K_A",
+   "dosya": "02_Ticaret/DukkanliApt_S_4K_A.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 16.1,
+   "kat": 4,
+   "ucgen_lod": [
+    478,
+    246,
+    64
+   ]
+  },
+  {
+   "tip": "DukkanliApt_S_4K_B",
+   "dosya": "02_Ticaret/DukkanliApt_S_4K_B.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 16.1,
+   "kat": 4,
+   "ucgen_lod": [
+    478,
+    246,
+    64
+   ]
+  },
+  {
+   "tip": "DukkanliApt_S_4K_C",
+   "dosya": "02_Ticaret/DukkanliApt_S_4K_C.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 15.8,
+   "kat": 4,
+   "ucgen_lod": [
+    528,
+    286,
+    60
+   ]
+  },
+  {
+   "tip": "DukkanliApt_S_5K_A",
+   "dosya": "02_Ticaret/DukkanliApt_S_5K_A.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 19.1,
+   "kat": 5,
+   "ucgen_lod": [
+    598,
+    306,
+    72
+   ]
+  },
+  {
+   "tip": "DukkanliApt_S_5K_B",
+   "dosya": "02_Ticaret/DukkanliApt_S_5K_B.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 19.1,
+   "kat": 5,
+   "ucgen_lod": [
+    598,
+    306,
+    72
+   ]
+  },
+  {
+   "tip": "DukkanliApt_S_5K_C",
+   "dosya": "02_Ticaret/DukkanliApt_S_5K_C.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 18.8,
+   "kat": 5,
+   "ucgen_lod": [
+    648,
+    346,
+    68
+   ]
+  },
+  {
+   "tip": "DukkanliApt_S_6K_A",
+   "dosya": "02_Ticaret/DukkanliApt_S_6K_A.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 22.1,
+   "kat": 6,
+   "ucgen_lod": [
+    718,
+    366,
+    80
+   ]
+  },
+  {
+   "tip": "DukkanliApt_S_6K_B",
+   "dosya": "02_Ticaret/DukkanliApt_S_6K_B.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 22.1,
+   "kat": 6,
+   "ucgen_lod": [
+    718,
+    366,
+    80
+   ]
+  },
+  {
+   "tip": "DukkanliApt_S_6K_C",
+   "dosya": "02_Ticaret/DukkanliApt_S_6K_C.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 21.8,
+   "kat": 6,
+   "ucgen_lod": [
+    768,
+    406,
+    76
+   ]
+  },
+  {
+   "tip": "DukkanliApt_S_7K_A",
+   "dosya": "02_Ticaret/DukkanliApt_S_7K_A.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 25.1,
+   "kat": 7,
+   "ucgen_lod": [
+    838,
+    426,
+    88
+   ]
+  },
+  {
+   "tip": "DukkanliApt_S_7K_B",
+   "dosya": "02_Ticaret/DukkanliApt_S_7K_B.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 25.1,
+   "kat": 7,
+   "ucgen_lod": [
+    838,
+    426,
+    88
+   ]
+  },
+  {
+   "tip": "DukkanliApt_S_7K_C",
+   "dosya": "02_Ticaret/DukkanliApt_S_7K_C.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 14,
+   "boy_m": 11,
+   "yukseklik_m": 24.8,
+   "kat": 7,
+   "ucgen_lod": [
+    888,
+    466,
+    84
+   ]
+  },
+  {
+   "tip": "DukkanliApt_M_3K_A",
+   "dosya": "02_Ticaret/DukkanliApt_M_3K_A.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 13.3,
+   "kat": 3,
+   "ucgen_lod": [
+    544,
+    258,
+    58
+   ]
+  },
+  {
+   "tip": "DukkanliApt_M_3K_B",
+   "dosya": "02_Ticaret/DukkanliApt_M_3K_B.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 13.3,
+   "kat": 3,
+   "ucgen_lod": [
+    544,
+    258,
+    58
+   ]
+  },
+  {
+   "tip": "DukkanliApt_M_3K_C",
+   "dosya": "02_Ticaret/DukkanliApt_M_3K_C.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 12.8,
+   "kat": 3,
+   "ucgen_lod": [
+    606,
+    298,
+    54
+   ]
+  },
+  {
+   "tip": "DukkanliApt_M_4K_A",
+   "dosya": "02_Ticaret/DukkanliApt_M_4K_A.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 16.3,
+   "kat": 4,
+   "ucgen_lod": [
+    730,
+    350,
+    66
+   ]
+  },
+  {
+   "tip": "DukkanliApt_M_4K_B",
+   "dosya": "02_Ticaret/DukkanliApt_M_4K_B.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 16.3,
+   "kat": 4,
+   "ucgen_lod": [
+    728,
+    350,
+    66
+   ]
+  },
+  {
+   "tip": "DukkanliApt_M_4K_C",
+   "dosya": "02_Ticaret/DukkanliApt_M_4K_C.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 15.8,
+   "kat": 4,
+   "ucgen_lod": [
+    788,
+    390,
+    62
+   ]
+  },
+  {
+   "tip": "DukkanliApt_M_5K_A",
+   "dosya": "02_Ticaret/DukkanliApt_M_5K_A.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 19.3,
+   "kat": 5,
+   "ucgen_lod": [
+    912,
+    442,
+    74
+   ]
+  },
+  {
+   "tip": "DukkanliApt_M_5K_B",
+   "dosya": "02_Ticaret/DukkanliApt_M_5K_B.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 19.3,
+   "kat": 5,
+   "ucgen_lod": [
+    914,
+    442,
+    74
+   ]
+  },
+  {
+   "tip": "DukkanliApt_M_5K_C",
+   "dosya": "02_Ticaret/DukkanliApt_M_5K_C.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 18.8,
+   "kat": 5,
+   "ucgen_lod": [
+    972,
+    482,
+    70
+   ]
+  },
+  {
+   "tip": "DukkanliApt_M_6K_A",
+   "dosya": "02_Ticaret/DukkanliApt_M_6K_A.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 22.3,
+   "kat": 6,
+   "ucgen_lod": [
+    1096,
+    534,
+    82
+   ]
+  },
+  {
+   "tip": "DukkanliApt_M_6K_B",
+   "dosya": "02_Ticaret/DukkanliApt_M_6K_B.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 22.3,
+   "kat": 6,
+   "ucgen_lod": [
+    1096,
+    534,
+    82
+   ]
+  },
+  {
+   "tip": "DukkanliApt_M_6K_C",
+   "dosya": "02_Ticaret/DukkanliApt_M_6K_C.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 21.8,
+   "kat": 6,
+   "ucgen_lod": [
+    1158,
+    574,
+    78
+   ]
+  },
+  {
+   "tip": "DukkanliApt_M_7K_A",
+   "dosya": "02_Ticaret/DukkanliApt_M_7K_A.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 25.3,
+   "kat": 7,
+   "ucgen_lod": [
+    1282,
+    626,
+    90
+   ]
+  },
+  {
+   "tip": "DukkanliApt_M_7K_B",
+   "dosya": "02_Ticaret/DukkanliApt_M_7K_B.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 25.3,
+   "kat": 7,
+   "ucgen_lod": [
+    1280,
+    626,
+    90
+   ]
+  },
+  {
+   "tip": "DukkanliApt_M_7K_C",
+   "dosya": "02_Ticaret/DukkanliApt_M_7K_C.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 24.8,
+   "kat": 7,
+   "ucgen_lod": [
+    1340,
+    666,
+    86
+   ]
+  },
+  {
+   "tip": "DukkanliApt_L_3K_A",
+   "dosya": "02_Ticaret/DukkanliApt_L_3K_A.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 13.5,
+   "kat": 3,
+   "ucgen_lod": [
+    698,
+    314,
+    60
+   ]
+  },
+  {
+   "tip": "DukkanliApt_L_3K_B",
+   "dosya": "02_Ticaret/DukkanliApt_L_3K_B.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 13.5,
+   "kat": 3,
+   "ucgen_lod": [
+    700,
+    314,
+    60
+   ]
+  },
+  {
+   "tip": "DukkanliApt_L_3K_C",
+   "dosya": "02_Ticaret/DukkanliApt_L_3K_C.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 12.8,
+   "kat": 3,
+   "ucgen_lod": [
+    740,
+    354,
+    56
+   ]
+  },
+  {
+   "tip": "DukkanliApt_L_4K_A",
+   "dosya": "02_Ticaret/DukkanliApt_L_4K_A.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 16.5,
+   "kat": 4,
+   "ucgen_lod": [
+    932,
+    430,
+    68
+   ]
+  },
+  {
+   "tip": "DukkanliApt_L_4K_B",
+   "dosya": "02_Ticaret/DukkanliApt_L_4K_B.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 16.5,
+   "kat": 4,
+   "ucgen_lod": [
+    930,
+    430,
+    68
+   ]
+  },
+  {
+   "tip": "DukkanliApt_L_4K_C",
+   "dosya": "02_Ticaret/DukkanliApt_L_4K_C.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 15.8,
+   "kat": 4,
+   "ucgen_lod": [
+    972,
+    470,
+    64
+   ]
+  },
+  {
+   "tip": "DukkanliApt_L_5K_A",
+   "dosya": "02_Ticaret/DukkanliApt_L_5K_A.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 19.5,
+   "kat": 5,
+   "ucgen_lod": [
+    1164,
+    546,
+    76
+   ]
+  },
+  {
+   "tip": "DukkanliApt_L_5K_B",
+   "dosya": "02_Ticaret/DukkanliApt_L_5K_B.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 19.5,
+   "kat": 5,
+   "ucgen_lod": [
+    1164,
+    546,
+    76
+   ]
+  },
+  {
+   "tip": "DukkanliApt_L_5K_C",
+   "dosya": "02_Ticaret/DukkanliApt_L_5K_C.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 18.8,
+   "kat": 5,
+   "ucgen_lod": [
+    1202,
+    586,
+    72
+   ]
+  },
+  {
+   "tip": "DukkanliApt_L_6K_A",
+   "dosya": "02_Ticaret/DukkanliApt_L_6K_A.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 22.5,
+   "kat": 6,
+   "ucgen_lod": [
+    1394,
+    662,
+    84
+   ]
+  },
+  {
+   "tip": "DukkanliApt_L_6K_B",
+   "dosya": "02_Ticaret/DukkanliApt_L_6K_B.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 22.5,
+   "kat": 6,
+   "ucgen_lod": [
+    1396,
+    662,
+    84
+   ]
+  },
+  {
+   "tip": "DukkanliApt_L_6K_C",
+   "dosya": "02_Ticaret/DukkanliApt_L_6K_C.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 21.8,
+   "kat": 6,
+   "ucgen_lod": [
+    1436,
+    702,
+    80
+   ]
+  },
+  {
+   "tip": "DukkanliApt_L_7K_A",
+   "dosya": "02_Ticaret/DukkanliApt_L_7K_A.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 25.5,
+   "kat": 7,
+   "ucgen_lod": [
+    1628,
+    778,
+    92
+   ]
+  },
+  {
+   "tip": "DukkanliApt_L_7K_B",
+   "dosya": "02_Ticaret/DukkanliApt_L_7K_B.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 25.5,
+   "kat": 7,
+   "ucgen_lod": [
+    1626,
+    778,
+    92
+   ]
+  },
+  {
+   "tip": "DukkanliApt_L_7K_C",
+   "dosya": "02_Ticaret/DukkanliApt_L_7K_C.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 24.8,
+   "kat": 7,
+   "ucgen_lod": [
+    1668,
+    818,
+    88
+   ]
+  },
+  {
+   "tip": "IsHani_4K_A",
+   "dosya": "02_Ticaret/IsHani_4K_A.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 26,
+   "boy_m": 18,
+   "yukseklik_m": 17.6,
+   "kat": 4,
+   "ucgen_lod": [
+    162,
+    118,
+    54
+   ]
+  },
+  {
+   "tip": "IsHani_6K_A",
+   "dosya": "02_Ticaret/IsHani_6K_A.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 26,
+   "boy_m": 18,
+   "yukseklik_m": 24.8,
+   "kat": 6,
+   "ucgen_lod": [
+    178,
+    134,
+    70
+   ]
+  },
+  {
+   "tip": "IsHani_4K_B",
+   "dosya": "02_Ticaret/IsHani_4K_B.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 26,
+   "boy_m": 18,
+   "yukseklik_m": 17.6,
+   "kat": 4,
+   "ucgen_lod": [
+    162,
+    118,
+    54
+   ]
+  },
+  {
+   "tip": "IsHani_6K_B",
+   "dosya": "02_Ticaret/IsHani_6K_B.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 26,
+   "boy_m": 18,
+   "yukseklik_m": 24.8,
+   "kat": 6,
+   "ucgen_lod": [
+    178,
+    134,
+    70
+   ]
+  },
+  {
+   "tip": "DukkanSirasi_A",
+   "dosya": "02_Ticaret/DukkanSirasi_A.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 24,
+   "boy_m": 10,
+   "yukseklik_m": 5.3,
+   "kat": 1,
+   "ucgen_lod": [
+    114,
+    114,
+    40
+   ]
+  },
+  {
+   "tip": "DukkanSirasi_B",
+   "dosya": "02_Ticaret/DukkanSirasi_B.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 24,
+   "boy_m": 10,
+   "yukseklik_m": 5.3,
+   "kat": 1,
+   "ucgen_lod": [
+    114,
+    114,
+    40
+   ]
+  },
+  {
+   "tip": "Market_A",
+   "dosya": "02_Ticaret/Market_A.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 32,
+   "boy_m": 22,
+   "yukseklik_m": 7.3,
+   "kat": 1,
+   "ucgen_lod": [
+    80,
+    80,
+    26
+   ]
+  },
+  {
+   "tip": "Otel_A",
+   "dosya": "02_Ticaret/Otel_A.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 28,
+   "boy_m": 17,
+   "yukseklik_m": 28.8,
+   "kat": 8,
+   "ucgen_lod": [
+    872,
+    488,
+    86
+   ]
+  },
+  {
+   "tip": "Otel_B",
+   "dosya": "02_Ticaret/Otel_B.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 28,
+   "boy_m": 17,
+   "yukseklik_m": 22.4,
+   "kat": 6,
+   "ucgen_lod": [
+    680,
+    392,
+    70
+   ]
+  },
+  {
+   "tip": "Akaryakit_A",
+   "dosya": "02_Ticaret/Akaryakit_A.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 26,
+   "boy_m": 18,
+   "yukseklik_m": 7.5,
+   "kat": 1,
+   "ucgen_lod": [
+    160,
+    160,
+    70
+   ]
+  },
+  {
+   "tip": "AVM_Genel",
+   "dosya": "02_Ticaret/AVM_Genel.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 70,
+   "boy_m": 45,
+   "yukseklik_m": 16.7,
+   "kat": 3,
+   "ucgen_lod": [
+    202,
+    202,
+    60
+   ]
+  },
+  {
+   "tip": "Okul_A",
+   "dosya": "03_Kamu/Okul_A.glb",
+   "kategori": "03_Kamu",
+   "en_m": 50,
+   "boy_m": 17,
+   "yukseklik_m": 14.3,
+   "kat": 3,
+   "ucgen_lod": [
+    536,
+    304,
+    48
+   ]
+  },
+  {
+   "tip": "Okul_B",
+   "dosya": "03_Kamu/Okul_B.glb",
+   "kategori": "03_Kamu",
+   "en_m": 36,
+   "boy_m": 17,
+   "yukseklik_m": 14.3,
+   "kat": 3,
+   "ucgen_lod": [
+    440,
+    256,
+    48
+   ]
+  },
+  {
+   "tip": "Fakulte_A",
+   "dosya": "03_Kamu/Fakulte_A.glb",
+   "kategori": "03_Kamu",
+   "en_m": 56,
+   "boy_m": 18,
+   "yukseklik_m": 16.8,
+   "kat": 4,
+   "ucgen_lod": [
+    154,
+    154,
+    52
+   ]
+  },
+  {
+   "tip": "Fakulte_B",
+   "dosya": "03_Kamu/Fakulte_B.glb",
+   "kategori": "03_Kamu",
+   "en_m": 34,
+   "boy_m": 18,
+   "yukseklik_m": 13.4,
+   "kat": 3,
+   "ucgen_lod": [
+    146,
+    146,
+    44
+   ]
+  },
+  {
+   "tip": "Hastane_A",
+   "dosya": "03_Kamu/Hastane_A.glb",
+   "kategori": "03_Kamu",
+   "en_m": 54,
+   "boy_m": 24,
+   "yukseklik_m": 23.8,
+   "kat": 6,
+   "ucgen_lod": [
+    184,
+    184,
+    72
+   ]
+  },
+  {
+   "tip": "Hastane_B",
+   "dosya": "03_Kamu/Hastane_B.glb",
+   "kategori": "03_Kamu",
+   "en_m": 34,
+   "boy_m": 20,
+   "yukseklik_m": 17.0,
+   "kat": 4,
+   "ucgen_lod": [
+    168,
+    168,
+    56
+   ]
+  },
+  {
+   "tip": "SaglikOcagi_A",
+   "dosya": "03_Kamu/SaglikOcagi_A.glb",
+   "kategori": "03_Kamu",
+   "en_m": 22,
+   "boy_m": 14,
+   "yukseklik_m": 10.1,
+   "kat": 2,
+   "ucgen_lod": [
+    152,
+    152,
+    40
+   ]
+  },
+  {
+   "tip": "ResmiDaire_A",
+   "dosya": "03_Kamu/ResmiDaire_A.glb",
+   "kategori": "03_Kamu",
+   "en_m": 38,
+   "boy_m": 16,
+   "yukseklik_m": 17.5,
+   "kat": 4,
+   "ucgen_lod": [
+    542,
+    306,
+    56
+   ]
+  },
+  {
+   "tip": "ResmiDaire_B",
+   "dosya": "03_Kamu/ResmiDaire_B.glb",
+   "kategori": "03_Kamu",
+   "en_m": 24,
+   "boy_m": 15,
+   "yukseklik_m": 13.9,
+   "kat": 3,
+   "ucgen_lod": [
+    310,
+    190,
+    48
+   ]
+  },
+  {
+   "tip": "Karakol_A",
+   "dosya": "03_Kamu/Karakol_A.glb",
+   "kategori": "03_Kamu",
+   "en_m": 22,
+   "boy_m": 14,
+   "yukseklik_m": 9.0,
+   "kat": 2,
+   "ucgen_lod": [
+    250,
+    166,
+    38
+   ]
+  },
+  {
+   "tip": "Itfaiye_A",
+   "dosya": "03_Kamu/Itfaiye_A.glb",
+   "kategori": "03_Kamu",
+   "en_m": 34,
+   "boy_m": 16,
+   "yukseklik_m": 15.7,
+   "kat": 2,
+   "ucgen_lod": [
+    284,
+    168,
+    56
+   ]
+  },
+  {
+   "tip": "Cami_S",
+   "dosya": "04_Dini/Cami_S.glb",
+   "kategori": "04_Dini",
+   "en_m": 12,
+   "boy_m": 12,
+   "yukseklik_m": 20.6,
+   "kat": 1,
+   "ucgen_lod": [
+    384,
+    208,
+    126
+   ]
+  },
+  {
+   "tip": "Cami_M",
+   "dosya": "04_Dini/Cami_M.glb",
+   "kategori": "04_Dini",
+   "en_m": 20,
+   "boy_m": 20,
+   "yukseklik_m": 30.9,
+   "kat": 1,
+   "ucgen_lod": [
+    1130,
+    510,
+    148
+   ]
+  },
+  {
+   "tip": "Cami_L",
+   "dosya": "04_Dini/Cami_L.glb",
+   "kategori": "04_Dini",
+   "en_m": 30,
+   "boy_m": 30,
+   "yukseklik_m": 47.4,
+   "kat": 1,
+   "ucgen_lod": [
+    1351,
+    622,
+    212
+   ]
+  },
+  {
+   "tip": "Kilise_A",
+   "dosya": "04_Dini/Kilise_A.glb",
+   "kategori": "04_Dini",
+   "en_m": 12,
+   "boy_m": 20,
+   "yukseklik_m": 14.5,
+   "kat": 1,
+   "ucgen_lod": [
+    86,
+    66,
+    44
+   ]
+  },
+  {
+   "tip": "Atolye_A",
+   "dosya": "05_Sanayi/Atolye_A.glb",
+   "kategori": "05_Sanayi",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 6.5,
+   "kat": 1,
+   "ucgen_lod": [
+    56,
+    44,
+    36
+   ]
+  },
+  {
+   "tip": "Depo_A",
+   "dosya": "05_Sanayi/Depo_A.glb",
+   "kategori": "05_Sanayi",
+   "en_m": 40,
+   "boy_m": 24,
+   "yukseklik_m": 10.1,
+   "kat": 1,
+   "ucgen_lod": [
+    62,
+    46,
+    38
+   ]
+  },
+  {
+   "tip": "Fabrika_A",
+   "dosya": "05_Sanayi/Fabrika_A.glb",
+   "kategori": "05_Sanayi",
+   "en_m": 60,
+   "boy_m": 36,
+   "yukseklik_m": 12.0,
+   "kat": 2,
+   "ucgen_lod": [
+    164,
+    117,
+    62
+   ]
+  },
+  {
+   "tip": "Atolye_B",
+   "dosya": "05_Sanayi/Atolye_B.glb",
+   "kategori": "05_Sanayi",
+   "en_m": 20,
+   "boy_m": 14,
+   "yukseklik_m": 6.5,
+   "kat": 1,
+   "ucgen_lod": [
+    56,
+    44,
+    36
+   ]
+  },
+  {
+   "tip": "Depo_B",
+   "dosya": "05_Sanayi/Depo_B.glb",
+   "kategori": "05_Sanayi",
+   "en_m": 40,
+   "boy_m": 24,
+   "yukseklik_m": 10.1,
+   "kat": 1,
+   "ucgen_lod": [
+    62,
+    46,
+    38
+   ]
+  },
+  {
+   "tip": "Fabrika_B",
+   "dosya": "05_Sanayi/Fabrika_B.glb",
+   "kategori": "05_Sanayi",
+   "en_m": 60,
+   "boy_m": 36,
+   "yukseklik_m": 22.0,
+   "kat": 2,
+   "ucgen_lod": [
+    108,
+    93,
+    85
+   ]
+  },
+  {
+   "tip": "SanayiDukkan_A",
+   "dosya": "05_Sanayi/SanayiDukkan_A.glb",
+   "kategori": "05_Sanayi",
+   "en_m": 30,
+   "boy_m": 14,
+   "yukseklik_m": 7.0,
+   "kat": 1,
+   "ucgen_lod": [
+    48,
+    44,
+    34
+   ]
+  },
+  {
+   "tip": "Silo_A",
+   "dosya": "05_Sanayi/Silo_A.glb",
+   "kategori": "05_Sanayi",
+   "en_m": 14,
+   "boy_m": 14,
+   "yukseklik_m": 15.0,
+   "kat": 1,
+   "ucgen_lod": [
+    282,
+    142,
+    102
+   ]
+  },
+  {
+   "tip": "HarputEvi_A",
+   "dosya": "06_Tarihi/HarputEvi_A.glb",
+   "kategori": "06_Tarihi",
+   "en_m": 11,
+   "boy_m": 9,
+   "yukseklik_m": 8.2,
+   "kat": 2,
+   "ucgen_lod": [
+    132,
+    70,
+    50
+   ]
+  },
+  {
+   "tip": "HarputEvi_B",
+   "dosya": "06_Tarihi/HarputEvi_B.glb",
+   "kategori": "06_Tarihi",
+   "en_m": 11,
+   "boy_m": 9,
+   "yukseklik_m": 8.2,
+   "kat": 2,
+   "ucgen_lod": [
+    142,
+    80,
+    46
+   ]
+  },
+  {
+   "tip": "Kumbet_A",
+   "dosya": "06_Tarihi/Kumbet_A.glb",
+   "kategori": "06_Tarihi",
+   "en_m": 9,
+   "boy_m": 9,
+   "yukseklik_m": 11.0,
+   "kat": 1,
+   "ucgen_lod": [
+    68,
+    50,
+    50
+   ]
+  },
+  {
+   "tip": "UluCami_Harput",
+   "dosya": "06_Tarihi/UluCami_Harput.glb",
+   "kategori": "06_Tarihi",
+   "en_m": 36,
+   "boy_m": 30,
+   "yukseklik_m": 31.3,
+   "kat": 1,
+   "ucgen_lod": [
+    434,
+    230,
+    117
+   ]
+  },
+  {
+   "tip": "SporSalonu_A",
+   "dosya": "07_Spor_Park/SporSalonu_A.glb",
+   "kategori": "07_Spor_Park",
+   "en_m": 46,
+   "boy_m": 30,
+   "yukseklik_m": 12.6,
+   "kat": 2,
+   "ucgen_lod": [
+    112,
+    112,
+    48
+   ]
+  },
+  {
+   "tip": "HaliSaha_A",
+   "dosya": "07_Spor_Park/HaliSaha_A.glb",
+   "kategori": "07_Spor_Park",
+   "en_m": 40,
+   "boy_m": 22,
+   "yukseklik_m": 5.0,
+   "kat": 1,
+   "ucgen_lod": [
+    334,
+    134,
+    102
+   ]
+  },
+  {
+   "tip": "FutbolSahasi_A",
+   "dosya": "07_Spor_Park/FutbolSahasi_A.glb",
+   "kategori": "07_Spor_Park",
+   "en_m": 100,
+   "boy_m": 64,
+   "yukseklik_m": 2.8,
+   "kat": 1,
+   "ucgen_lod": [
+    134,
+    134,
+    102
+   ]
+  },
+  {
+   "tip": "BasketSahasi_A",
+   "dosya": "07_Spor_Park/BasketSahasi_A.glb",
+   "kategori": "07_Spor_Park",
+   "en_m": 28,
+   "boy_m": 15,
+   "yukseklik_m": 4.0,
+   "kat": 1,
+   "ucgen_lod": [
+    94,
+    94,
+    62
+   ]
+  },
+  {
+   "tip": "OyunParki_A",
+   "dosya": "07_Spor_Park/OyunParki_A.glb",
+   "kategori": "07_Spor_Park",
+   "en_m": 16,
+   "boy_m": 12,
+   "yukseklik_m": 4.8,
+   "kat": 1,
+   "ucgen_lod": [
+    158,
+    158,
+    148
+   ]
+  },
+  {
+   "tip": "OtobusDuragi_A",
+   "dosya": "08_Ulasim/OtobusDuragi_A.glb",
+   "kategori": "08_Ulasim",
+   "en_m": 4.5,
+   "boy_m": 1.8,
+   "yukseklik_m": 2.6,
+   "kat": 1,
+   "ucgen_lod": [
+    56,
+    56,
+    56
+   ]
+  },
+  {
+   "tip": "EnerjiDiregi_A",
+   "dosya": "09_Altyapi/EnerjiDiregi_A.glb",
+   "kategori": "09_Altyapi",
+   "en_m": 8,
+   "boy_m": 8,
+   "yukseklik_m": 32.0,
+   "kat": 1,
+   "ucgen_lod": [
+    184,
+    124,
+    60
+   ]
+  },
+  {
+   "tip": "GunesPaneli_A",
+   "dosya": "09_Altyapi/GunesPaneli_A.glb",
+   "kategori": "09_Altyapi",
+   "en_m": 24,
+   "boy_m": 4,
+   "yukseklik_m": 2.4,
+   "kat": 1,
+   "ucgen_lod": [
+    48,
+    48,
+    48
+   ]
+  },
+  {
+   "tip": "Trafo_A",
+   "dosya": "09_Altyapi/Trafo_A.glb",
+   "kategori": "09_Altyapi",
+   "en_m": 5,
+   "boy_m": 4,
+   "yukseklik_m": 4.0,
+   "kat": 1,
+   "ucgen_lod": [
+    26,
+    26,
+    16
+   ]
+  },
+  {
+   "tip": "RadyoKulesi_A",
+   "dosya": "09_Altyapi/RadyoKulesi_A.glb",
+   "kategori": "09_Altyapi",
+   "en_m": 6,
+   "boy_m": 6,
+   "yukseklik_m": 34.0,
+   "kat": 1,
+   "ucgen_lod": [
+    130,
+    95,
+    95
+   ]
+  },
+  {
+   "tip": "SuDeposu_A",
+   "dosya": "09_Altyapi/SuDeposu_A.glb",
+   "kategori": "09_Altyapi",
+   "en_m": 12,
+   "boy_m": 12,
+   "yukseklik_m": 6.1,
+   "kat": 1,
+   "ucgen_lod": [
+    150,
+    60,
+    40
+   ]
+  },
+  {
+   "tip": "Cinar_A",
+   "dosya": "10_Doga/Cinar_A.glb",
+   "kategori": "10_Doga",
+   "en_m": 6,
+   "boy_m": 6,
+   "yukseklik_m": 7.8,
+   "kat": 1,
+   "ucgen_lod": [
+    88,
+    40,
+    18
+   ]
+  },
+  {
+   "tip": "Cinar_B",
+   "dosya": "10_Doga/Cinar_B.glb",
+   "kategori": "10_Doga",
+   "en_m": 6,
+   "boy_m": 6,
+   "yukseklik_m": 7.5,
+   "kat": 1,
+   "ucgen_lod": [
+    88,
+    40,
+    18
+   ]
+  },
+  {
+   "tip": "Kavak_A",
+   "dosya": "10_Doga/Kavak_A.glb",
+   "kategori": "10_Doga",
+   "en_m": 6,
+   "boy_m": 6,
+   "yukseklik_m": 12.9,
+   "kat": 1,
+   "ucgen_lod": [
+    46,
+    40,
+    18
+   ]
+  },
+  {
+   "tip": "Kavak_B",
+   "dosya": "10_Doga/Kavak_B.glb",
+   "kategori": "10_Doga",
+   "en_m": 6,
+   "boy_m": 6,
+   "yukseklik_m": 12.8,
+   "kat": 1,
+   "ucgen_lod": [
+    46,
+    40,
+    18
+   ]
+  },
+  {
+   "tip": "Cam_A",
+   "dosya": "10_Doga/Cam_A.glb",
+   "kategori": "10_Doga",
+   "en_m": 6,
+   "boy_m": 6,
+   "yukseklik_m": 8.5,
+   "kat": 1,
+   "ucgen_lod": [
+    36,
+    31,
+    15
+   ]
+  },
+  {
+   "tip": "Cam_B",
+   "dosya": "10_Doga/Cam_B.glb",
+   "kategori": "10_Doga",
+   "en_m": 6,
+   "boy_m": 6,
+   "yukseklik_m": 7.0,
+   "kat": 1,
+   "ucgen_lod": [
+    36,
+    31,
+    15
+   ]
+  },
+  {
+   "tip": "Meyve_A",
+   "dosya": "10_Doga/Meyve_A.glb",
+   "kategori": "10_Doga",
+   "en_m": 6,
+   "boy_m": 6,
+   "yukseklik_m": 4.1,
+   "kat": 1,
+   "ucgen_lod": [
+    46,
+    40,
+    18
+   ]
+  },
+  {
+   "tip": "Meyve_B",
+   "dosya": "10_Doga/Meyve_B.glb",
+   "kategori": "10_Doga",
+   "en_m": 6,
+   "boy_m": 6,
+   "yukseklik_m": 3.9,
+   "kat": 1,
+   "ucgen_lod": [
+    46,
+    40,
+    18
+   ]
+  },
+  {
+   "tip": "Cali_A",
+   "dosya": "10_Doga/Cali_A.glb",
+   "kategori": "10_Doga",
+   "en_m": 6,
+   "boy_m": 6,
+   "yukseklik_m": 1.2,
+   "kat": 1,
+   "ucgen_lod": [
+    30,
+    30,
+    8
+   ]
+  },
+  {
+   "tip": "Cali_B",
+   "dosya": "10_Doga/Cali_B.glb",
+   "kategori": "10_Doga",
+   "en_m": 6,
+   "boy_m": 6,
+   "yukseklik_m": 1.1,
+   "kat": 1,
+   "ucgen_lod": [
+    30,
+    30,
+    8
+   ]
+  },
+  {
+   "tip": "Kaya_A",
+   "dosya": "10_Doga/Kaya_A.glb",
+   "kategori": "10_Doga",
+   "en_m": 4,
+   "boy_m": 4,
+   "yukseklik_m": 1.3,
+   "kat": 1,
+   "ucgen_lod": [
+    36,
+    30,
+    8
+   ]
+  },
+  {
+   "tip": "Kaya_B",
+   "dosya": "10_Doga/Kaya_B.glb",
+   "kategori": "10_Doga",
+   "en_m": 6,
+   "boy_m": 5,
+   "yukseklik_m": 1.5,
+   "kat": 1,
+   "ucgen_lod": [
+    36,
+    30,
+    8
+   ]
+  },
+  {
+   "tip": "SokakLambasi_A",
+   "dosya": "11_Sokak/SokakLambasi_A.glb",
+   "kategori": "11_Sokak",
+   "en_m": 2,
+   "boy_m": 0.4,
+   "yukseklik_m": 8.0,
+   "kat": 1,
+   "ucgen_lod": [
+    34,
+    34,
+    34
+   ]
+  },
+  {
+   "tip": "TrafikLambasi_A",
+   "dosya": "11_Sokak/TrafikLambasi_A.glb",
+   "kategori": "11_Sokak",
+   "en_m": 1,
+   "boy_m": 1,
+   "yukseklik_m": 3.6,
+   "kat": 1,
+   "ucgen_lod": [
+    52,
+    52,
+    52
+   ]
+  },
+  {
+   "tip": "Bank_A",
+   "dosya": "11_Sokak/Bank_A.glb",
+   "kategori": "11_Sokak",
+   "en_m": 1.8,
+   "boy_m": 0.6,
+   "yukseklik_m": 0.9,
+   "kat": 1,
+   "ucgen_lod": [
+    42,
+    42,
+    42
+   ]
+  },
+  {
+   "tip": "Araba_A",
+   "dosya": "11_Sokak/Araba_A.glb",
+   "kategori": "11_Sokak",
+   "en_m": 4.3,
+   "boy_m": 1.8,
+   "yukseklik_m": 1.5,
+   "kat": 1,
+   "ucgen_lod": [
+    60,
+    20,
+    20
+   ]
+  },
+  {
+   "tip": "Araba_B",
+   "dosya": "11_Sokak/Araba_B.glb",
+   "kategori": "11_Sokak",
+   "en_m": 4.3,
+   "boy_m": 1.8,
+   "yukseklik_m": 1.5,
+   "kat": 1,
+   "ucgen_lod": [
+    60,
+    20,
+    20
+   ]
+  },
+  {
+   "tip": "Araba_C",
+   "dosya": "11_Sokak/Araba_C.glb",
+   "kategori": "11_Sokak",
+   "en_m": 4.3,
+   "boy_m": 1.8,
+   "yukseklik_m": 1.5,
+   "kat": 1,
+   "ucgen_lod": [
+    60,
+    20,
+    20
+   ]
+  },
+  {
+   "tip": "Araba_D",
+   "dosya": "11_Sokak/Araba_D.glb",
+   "kategori": "11_Sokak",
+   "en_m": 4.3,
+   "boy_m": 1.8,
+   "yukseklik_m": 1.5,
+   "kat": 1,
+   "ucgen_lod": [
+    60,
+    20,
+    20
+   ]
+  },
+  {
+   "tip": "Minibus_A",
+   "dosya": "11_Sokak/Minibus_A.glb",
+   "kategori": "11_Sokak",
+   "en_m": 6,
+   "boy_m": 2.1,
+   "yukseklik_m": 2.5,
+   "kat": 1,
+   "ucgen_lod": [
+    58,
+    18,
+    18
+   ]
+  },
+  {
+   "tip": "Otobus_A",
+   "dosya": "11_Sokak/Otobus_A.glb",
+   "kategori": "11_Sokak",
+   "en_m": 12,
+   "boy_m": 2.5,
+   "yukseklik_m": 3.1,
+   "kat": 1,
+   "ucgen_lod": [
+    58,
+    18,
+    18
+   ]
+  },
+  {
+   "tip": "Kamyon_A",
+   "dosya": "11_Sokak/Kamyon_A.glb",
+   "kategori": "11_Sokak",
+   "en_m": 8.5,
+   "boy_m": 2.5,
+   "yukseklik_m": 3.3,
+   "kat": 1,
+   "ucgen_lod": [
+    70,
+    30,
+    30
+   ]
+  },
+  {
+   "tip": "AVM_Park23",
+   "dosya": "02_Ticaret/AVM_Park23.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 119.0,
+   "boy_m": 97.2,
+   "yukseklik_m": 20.0,
+   "kat": 4,
+   "ucgen_lod": [
+    500,
+    496,
+    116
+   ]
+  },
+  {
+   "tip": "AVM_Elysium",
+   "dosya": "02_Ticaret/AVM_Elysium.glb",
+   "kategori": "02_Ticaret",
+   "en_m": 143.5,
+   "boy_m": 129.4,
+   "yukseklik_m": 25.0,
+   "kat": 4,
+   "ucgen_lod": [
+    519,
+    515,
+    135
+   ]
+  },
+  {
+   "tip": "Belediye_Elazig",
+   "dosya": "03_Kamu/Belediye_Elazig.glb",
+   "kategori": "03_Kamu",
+   "en_m": 93.0,
+   "boy_m": 72.3,
+   "yukseklik_m": 33.0,
+   "kat": 7,
+   "ucgen_lod": [
+    1738,
+    930,
+    126
+   ]
+  },
+  {
+   "tip": "Valilik_Elazig",
+   "dosya": "03_Kamu/Valilik_Elazig.glb",
+   "kategori": "03_Kamu",
+   "en_m": 43.6,
+   "boy_m": 34.8,
+   "yukseklik_m": 20.6,
+   "kat": 5,
+   "ucgen_lod": [
+    758,
+    412,
+    172
+   ]
+  },
+  {
+   "tip": "Stadyum_Elazig",
+   "dosya": "07_Spor_Park/Stadyum_Elazig.glb",
+   "kategori": "07_Spor_Park",
+   "en_m": 152.3,
+   "boy_m": 187.4,
+   "yukseklik_m": 24.0,
+   "kat": 3,
+   "ucgen_lod": [
+    1038,
+    798,
+    182
+   ]
+  },
+  {
+   "tip": "Gar_Elazig",
+   "dosya": "08_Ulasim/Gar_Elazig.glb",
+   "kategori": "08_Ulasim",
+   "en_m": 85.4,
+   "boy_m": 13.4,
+   "yukseklik_m": 14.7,
+   "kat": 2,
+   "ucgen_lod": [
+    470,
+    270,
+    66
+   ]
+  },
+  {
+   "tip": "Otogar_Elazig",
+   "dosya": "08_Ulasim/Otogar_Elazig.glb",
+   "kategori": "08_Ulasim",
+   "en_m": 137.7,
+   "boy_m": 53.6,
+   "yukseklik_m": 13.0,
+   "kat": 2,
+   "ucgen_lod": [
+    608,
+    368,
+    210
+   ]
+  },
+  {
+   "tip": "SehirHastanesi_AnaBlok",
+   "dosya": "03_Kamu/SehirHastanesi_AnaBlok.glb",
+   "kategori": "03_Kamu",
+   "en_m": 144.6,
+   "boy_m": 94.7,
+   "yukseklik_m": 33.8,
+   "kat": 8,
+   "ucgen_lod": [
+    432,
+    392,
+    228
+   ]
+  },
+  {
+   "tip": "SehirHastanesi_YGAP",
+   "dosya": "03_Kamu/SehirHastanesi_YGAP.glb",
+   "kategori": "03_Kamu",
+   "en_m": 158.6,
+   "boy_m": 94.4,
+   "yukseklik_m": 25.8,
+   "kat": 6,
+   "ucgen_lod": [
+    534,
+    534,
+    318
+   ]
+  },
+  {
+   "tip": "SehirHastanesi_BlokC",
+   "dosya": "03_Kamu/SehirHastanesi_BlokC.glb",
+   "kategori": "03_Kamu",
+   "en_m": 77.3,
+   "boy_m": 67.7,
+   "yukseklik_m": 25.8,
+   "kat": 6,
+   "ucgen_lod": [
+    342,
+    342,
+    194
+   ]
+  },
+  {
+   "tip": "FiratUni_Hastanesi",
+   "dosya": "03_Kamu/FiratUni_Hastanesi.glb",
+   "kategori": "03_Kamu",
+   "en_m": 139.4,
+   "boy_m": 124.7,
+   "yukseklik_m": 29.6,
+   "kat": 7,
+   "ucgen_lod": [
+    554,
+    554,
+    372
+   ]
+  },
+  {
+   "tip": "HarputKalesi",
+   "dosya": "06_Tarihi/HarputKalesi.glb",
+   "kategori": "06_Tarihi",
+   "en_m": 260,
+   "boy_m": 240,
+   "yukseklik_m": 23.1,
+   "kat": 1,
+   "ucgen_lod": [
+    7544,
+    1559,
+    1559
+   ]
+  }
+ ]
+}

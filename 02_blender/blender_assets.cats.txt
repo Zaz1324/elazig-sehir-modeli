@@ -1,0 +1,14 @@
+# Blender varlık katalogları
+VERSION 1
+
+b67b2840-43b3-5f06-a09a-9809bb8cc48e:Sehircilik/01_Konut:01_Konut
+e9dff759-60e7-5659-8616-bc0cffc3e6d7:Sehircilik/02_Ticaret:02_Ticaret
+08a1cca3-bab0-5ae1-a16d-89a2d38a1fb9:Sehircilik/03_Kamu:03_Kamu
+a91336bb-b852-592d-83a5-35aa509097bf:Sehircilik/04_Dini:04_Dini
+2886b36f-c9cc-57b3-a849-9d28e4102001:Sehircilik/05_Sanayi:05_Sanayi
+f87326aa-4a58-5931-8aae-4c96df83afea:Sehircilik/06_Tarihi:06_Tarihi
+ef24a089-9340-567c-80b4-5a023d51ffa5:Sehircilik/07_Spor_Park:07_Spor_Park
+9c08879b-7127-566b-98b0-055da96e4c68:Sehircilik/08_Ulasim:08_Ulasim
+4f8102e2-211a-5ed8-bb0c-3c0d93817bab:Sehircilik/09_Altyapi:09_Altyapi
+d3dae0bb-0433-5164-98d3-9fd05d7b2d5a:Sehircilik/10_Doga:10_Doga
+555f2e65-2737-555a-983e-4c1aa84a1c0c:Sehircilik/11_Sokak:11_Sokak

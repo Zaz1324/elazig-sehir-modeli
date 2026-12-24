@@ -1,0 +1,18 @@
+{
+ "genislik_m": 13000.0,
+ "boy_m": 8000.0,
+ "adim_m": 10.0,
+ "piksel": [
+  1301,
+  801
+ ],
+ "z_min": -45.0,
+ "z_maks": 492.0,
+ "sifir_kotu_deniz_seviyesi_m": 1000,
+ "formul": "z = z_min + piksel/65535*(z_maks-z_min)",
+ "satir_sirasi": "üst satır = kuzey",
+ "merkez_utm37n": [
+  518000,
+  4281000
+ ]
+}
